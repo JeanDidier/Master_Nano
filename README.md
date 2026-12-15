@@ -1,2 +1,3 @@
-# Master_Nano
-Repository for documents Master Nano
+# Master Nano
+Repository for protein-ligand interactions and dockings.
+
